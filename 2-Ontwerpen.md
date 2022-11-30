@@ -1,4 +1,4 @@
-# Ontwerpen
+# Ontwerpen 📝
 
 Ik heb ervoor gekozen om op de tekenmethodes pagina een intro tekst erbij te zetten, omdat ik vond dat de pagina zo direct begon zonder context. Dus ik heb zelf een tekst verzonnen (een groot deel heb ik uit het prototype overgenomen van de homepage). 
 
