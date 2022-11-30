@@ -4,7 +4,7 @@ Ik heb ervoor gekozen om op de tekenmethodes pagina een intro tekst erbij te zet
 
 # Schetsen & Figma
  
-(ipad schets moet ik er nog in zetten)
+(ipad schetsen: mobile, web schets moet ik er nog in zetten)
 
 ***
 
