@@ -1,1 +1,1 @@
-Coming soon
+Ik heb zoals altijd gebruik gemaakt van GitHub desktop app en GitHub pages om mijn website waar te maken.
