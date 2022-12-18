@@ -1,1 +1,1 @@
-Coming soon
+Ik heb de website getest op verschillende apparaten (ipad, kleinere laptop, grote laptop, twee verschillende groottes telefoons). De nieuwe content en categorieën zijn nog niet responsive, dus ik moet dat nog even doen. Naast dit ziet alles er heel goed uit. 
