@@ -5,3 +5,7 @@ Ik had gelukkig nog feedback gekregen van Charley over de website, toen ik weer 
 * Goed idee van de informerende tekst op de website, we gaan nog even kijken naar de tekst, maar het is een goed begin
 * Misschien de tekst wat breder over te pagina heen laten gaan
 * Het ziet er heel goed uit tot nu toe
+
+***
+
+Ik heb op verzoek ook nog de schetsen en figma versies van de responsive versie van de website gestuurd naar Charley, zodat zij dit kan bespreken met haar designer, want ze hadden zelf nog geen idee hoe de website er responsive uit zou zien. 
