@@ -9,3 +9,5 @@ Ik had gelukkig nog feedback gekregen van Charley over de website, toen ik weer 
 ***
 
 Ik heb op verzoek ook nog de schetsen en figma versies van de responsive versie van de website gestuurd naar Charley, zodat zij dit kan bespreken met haar designer, want ze hadden zelf nog geen idee hoe de website er responsive uit zou zien. 
+
+<img width="622" alt="Screenshot 2023-01-28 at 7 49 29 PM" src="https://user-images.githubusercontent.com/106411511/215285501-cd4831ff-de1e-472f-8371-b85bc3dd4ef1.png">
