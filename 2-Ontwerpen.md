@@ -18,4 +18,4 @@ Ik heb ervoor gekozen om op de tekenmethodes pagina een intro tekst erbij te zet
 
 Ik heb hier mijn schets nagemaakt in Figma om te zien hoe het er in de praktijk uit zou zien. 
 
-<img width="498" alt="Screenshot 2022-11-30 at 1 33 14 PM" src="https://user-images.githubusercontent.com/106411511/204797373-b19385e0-6442-41c5-a8c6-7b7270e10999.png">
+<img width="1284" alt="Screenshot 2023-01-30 at 12 00 31 AM" src="https://user-images.githubusercontent.com/106411511/215360594-b543859f-769c-4132-b0f2-4c1f361dedab.png">
